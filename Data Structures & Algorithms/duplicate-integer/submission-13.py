@@ -1,0 +1,9 @@
+class Solution:
+    def hasDuplicate(self, nums: List[int]) -> bool:
+        seen = {}
+        for n in nums:
+            seen = seen.get(n, 0) + 1
+        if nums != seen:
+            return True
+        return False
+        
